@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0097A7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@android:color/transparent"
+                android:src="@android:drawable/ic_media_previous"
+                android:tint="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="My Profile"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="First name" android:textColor="#E0F2F1" />
+        <EditText
+            android:id="@+id/inputFirst"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFFFF" android:textColor="#000000"
+            android:padding="12dp" android:enabled="false"
+            android:layout_marginBottom="12dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Last name" android:textColor="#E0F2F1" />
+        <EditText
+            android:id="@+id/inputLast"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFFFF" android:textColor="#000000"
+            android:padding="12dp" android:enabled="false"
+            android:layout_marginBottom="12dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Email" android:textColor="#E0F2F1" />
+        <EditText
+            android:id="@+id/inputEmail"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:background="#FFFFFF" android:textColor="#000000"
+            android:padding="12dp" android:enabled="false"
+            android:layout_marginBottom="12dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Contact number" android:textColor="#E0F2F1" />
+        <EditText
+            android:id="@+id/inputPhone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="phone"
+            android:background="#FFFFFF" android:textColor="#000000"
+            android:padding="12dp" android:enabled="false"
+            android:layout_marginBottom="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center">
+
+            <Button
+                android:id="@+id/btnEditProfile"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Edit"
+                android:backgroundTint="#0288D1" android:textColor="#FFFFFF"
+                android:padding="12dp" android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnSaveProfile"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Save"
+                android:backgroundTint="#00796B" android:textColor="#FFFFFF"
+                android:padding="12dp" android:enabled="false" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
